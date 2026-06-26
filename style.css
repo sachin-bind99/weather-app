@@ -1,0 +1,109 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+}
+
+#card{
+    width: 90%;
+    max-width: 350px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.searchinput{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.inputname{
+    flex: 1;
+}
+
+.inputname input{
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background-color: #f1f1f1;
+    font-size: 16px;
+}
+
+.search{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.search img{
+    width: 22px;
+    height: 22px;
+}
+
+.temp{
+    width: 60%;
+    height: 200px;
+    margin-top: 30px;
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;
+    color: #333;
+}
+.temp img{
+    height: 40%;
+    max-width: 50px;
+    font-size: small;
+}
+
+.otherdetails{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    color: #555;
+    font-size: 18px;
+    gap: 15px;
+}
+.humidity img{
+    border: solid rgb(146, 142, 142) 1px;
+    max-width: 30%;
+}
+.wind img{
+    border: solid rgb(146, 142, 142) 1px;
+    max-width: 30%;
+}
+.wind{
+    gap: 0.7rem;
+    display: flex;
+    flex-direction: row;
+}
+.humidity{
+    gap: 0.7rem;
+    display: flex;
+    flex-direction: row;
+}
